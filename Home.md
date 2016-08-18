@@ -11,7 +11,7 @@ Each Node class stores pointers to other Node classes, so links between nodes ca
 and downwards to define the arguments of the current node. For example Binary_Node has a pointer to the parent node and two pointers to the nodes defining the two arguments of its function. To ease legality checks in the syntax trees
 and to account for different numbers of downwards links, most of the methods for the base Node class are virtual, and specifically defined in the derived classes (for example the destructor or the node counter).
 
-The top node of the tree, also called root node, is always assumed to be a binary function (Binary_Node). This assumpiton, inherited from Hollick and Kuhlmann (1995), does not reduce the variety of mathematical expressions that can be represented through a syntax tree.
+The top node of the tree, also called _root node_, is always assumed to be a binary function (Binary_Node). This assumption, inherited from Hollick and Kuhlmann (1995), does not reduce the variety of mathematical expressions that can be represented through a syntax tree.
 
 **`Population`**  
 Class containing the arrays of the addresses (pointer arrays) of the individuals that define the GP population. Instead of inserting and removing numerical coefficients from the individuals each generation, it was opted for keeping two lists
