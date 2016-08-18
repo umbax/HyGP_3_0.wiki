@@ -27,6 +27,8 @@ It stores the primitives (variables and functions), the building data set provid
 **`Reporter`**  
 Class containing all the methods used to print results to file.
 
+  
+  
 
 **References**
 - M. Hollick and H. Kuhlmann, "_Genetic programming in C/C++_", CSE99/CIS899 final report, Computer and Information Science department, University of Pennsylvania, Philadelphia, USA, 1995
