@@ -14,7 +14,7 @@ and to account for different numbers of downwards links, most of the methods for
 The top node of the tree, also called _root node_, is always assumed to be a binary function (Binary_Node). This assumption, inherited from Hollick and Kuhlmann (1995), does not reduce the variety of mathematical expressions that can be represented through a syntax tree.
 
 **`Population`**  
-Class containing the arrays of the addresses (pointer arrays) of the individuals that define the GP population. Instead of inserting and removing numerical coefficients from the individuals each generation, it was opted for keeping two lists
+Class containing the arrays of the addresses (pointer arrays) of the _root nodes_ of the individuals that define the GP population. Instead of inserting and removing numerical coefficients from the individuals each generation, it was opted for keeping two lists
 of addresses, one corresponding to individuals without numerical coefficients and the other one to individuals with numerical coefficients. All the methods required for population random generation, population genetic modification (crossover and mutation), individual fitness evaluation, population sorting and termination criterion
 assessment were also implemented here.
 
