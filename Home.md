@@ -29,4 +29,4 @@ Class containing all the methods used to print results to file.
 
 
 **References**
-- M. Hollick and H. Kuhlmann, "_Genetic programming in C/C++_", CSE99/CIS899 final report, Computer and Information Science department, University of Pennsylvania, Philadelphia, USA, 1995 (code downloadable from http://www.cis.upenn.edu/ hollick/genetic/paper2.html)
+- M. Hollick and H. Kuhlmann, "_Genetic programming in C/C++_", CSE99/CIS899 final report, Computer and Information Science department, University of Pennsylvania, Philadelphia, USA, 1995 (code downloadable from http://www.cis.upenn.edu/hollick/genetic/paper2.html)
