@@ -1,4 +1,4 @@
-# Main classes used in HyGP
+# Main HyGP classes
 
 **`Node`**  
 Base class defining the atomic entity composing a syntax tree, from which Binary_Node, Unary_Node, Terminal_Var, Terminal_Const classes are derived. These derived classes are needed to allow syntax trees to represent mathematical expressions: 
@@ -22,7 +22,7 @@ assessment were also implemented here.
 It stores all the parameters required to set up a HyGP experiment (set of independent runs/evolutions), except the primitives (variables and functions), the building data set provided by the user or any additional data set to be used for problem specific knowledge exploitation.
 
 **`ProblemDefinition`**  
-It stores the primitives (variables and functions), the building data set provided by the user and any additional data set to be used for problem specific knowledge exploitation. A method for splitting the building data set and declaring which data subset has to be used for HyGP individual tuning and fitness evaluation is here implemented7, as well as a simple method to compute statistical data on the building data set. All the functions required for variable initialisation are also contained in ProblemDefinition.
+It stores the primitives (variables and functions), the building data set provided by the user and any additional data set to be used for problem specific knowledge exploitation. A method for splitting the building data set and declaring which data subset has to be used for HyGP individual tuning and fitness evaluation is here implemented, as well as a simple method to compute statistical data on the building data set. All the functions required for variable initialisation are also contained in ProblemDefinition.
 
 **`Reporter`**  
 Class containing all the methods used to print results to file.
